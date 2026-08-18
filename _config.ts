@@ -21,6 +21,7 @@ site.use(check_urls());
 site.use(brotli());
 site.use(mdx());
 site.copy("keys.txt", "keys");
+site.copy(".well-known");
 site.copy("styles");
 site.copy("assets");
 
